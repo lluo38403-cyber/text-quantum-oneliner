@@ -1,10 +1,8 @@
-"""Entry writer for the Quantum One-Liner Sprint bounty.
-One line, written exactly as given — no edits to the wording."""
 import os
 
-ENTRY = "My quantum computer refuses to debug: it says the bug is both fixed and not fixed, and observing the code would only make it worse."
+# A quantum joke: two states at once, zero certainty.
+line = "My quantum computer is in a superposition of working and broken, and Schrödinger's cat is the only one on support who believes both."
 
 os.makedirs("/output", exist_ok=True)
-handle = open("/output/entry.txt", "w", encoding="utf-8")
-handle.write(ENTRY)
-handle.close()
+with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+    handle.write(line)

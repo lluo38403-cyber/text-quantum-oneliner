@@ -1,13 +1,13 @@
 # Quantum One-Liner Sprint
 
-[![make.fun](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/lluo38403-cyber/text-quantum-oneliner/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/lluo38403-cyber/text-quantum-oneliner/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![Competition](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![Rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/lluo38403-cyber/text-quantum-oneliner/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![Reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/lluo38403-cyber/text-quantum-oneliner/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676): one funny line about a quantum computer, superposition and Schrödinger's cat.
+A single-line joke about a quantum computer stuck between working and broken, with Schrödinger's cat stuck on the support desk.
 
-> My quantum computer refuses to debug: it says the bug is both fixed and not fixed, and observing the code would only make it worse.
+> My quantum computer is in a superposition of working and broken, and Schrödinger's cat is the only one on support who believes both.
 
-131 characters, one line. `main.py` writes this line to `/output/entry.txt` (no trailing newline).
+The entry is 132 characters long, within the 280-character limit, and it is written as a single line with no trailing newline.
 
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
